@@ -9,6 +9,7 @@ Agent skills for the SEO jobs people ask their agents to do most. Each one works
 | [internal-links](skills/internal-links/SKILL.md) | Finds orphan and weakly linked pages and the links to add, each placed in a real sentence with real anchor text. |
 | [ai-search-visibility](skills/ai-search-visibility/SKILL.md) | Measures whether ChatGPT, Gemini, AI Mode and AI Overviews cite or mention a business, with share of voice and its margin of error. |
 | [site-audit](skills/site-audit/SKILL.md) | Runs a technical SEO audit: crawl findings in order, soft 404s, redirect and canonical conflicts, the 2 MB Googlebot cut-off, and Google's indexing status. |
+| [core-web-vitals](skills/core-web-vitals/SKILL.md) | Finds the pages that fail LCP, INP or CLS for real visitors, ranks them by search traffic, finds the cause and checks the fix in Chrome UX Report data. |
 
 ## Install
 
